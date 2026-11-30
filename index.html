@@ -24,21 +24,22 @@
   <main id="top" class="home">
 
     <!-- 1. HERO -->
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <h1>Digital Systems<br>Built for Real Businesses</h1>
+    <section class="hero hero-cinematic">
+      <video id="heroVideo" class="hero-background-video" autoplay muted loop playsinline preload="auto" poster="/assets/videos/hero-poster.jpg" aria-hidden="true">
+        <source src="/assets/videos/hero-background.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="wrap hero-foreground">
+        <h1 class="hero-fallback-title">Digital Systems<br>Built for Real Businesses</h1>
+        <div class="hero-bottom-content">
           <p>From on-premise digital signage to smart menu displays and premium websites — Knovalab builds practical technology that powers how businesses communicate, display, and grow.</p>
           <div class="btns">
             <a class="btn primary" href="#solutions">Explore Our Solutions</a>
             <a class="btn secondary" href="/portfolio/">See Our Work</a>
           </div>
         </div>
-        <div class="hero-visual">
-          <!-- PLACEHOLDER IMAGE — change the src later -->
-          <img class="img-fill" src="https://i.pinimg.com/736x/b1/b2/65/b1b265ef4a845ef4652ed8b2ac23239b.jpg" alt="Digital systems displayed across connected screens">
-        </div>
       </div>
+      <button id="heroVideoToggle" class="hero-video-toggle" type="button" hidden>Pause</button>
     </section>
 
     <!-- 2. WHO WE ARE -->
