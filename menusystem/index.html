@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Digital Menu Systems | Knovalab</title>
-  <meta name="description" content="Update prices, availability and layouts across every menu screen from one local dashboard.">
+  <meta name="description" content="Update prices, availability and layouts across your menu screens from one dashboard.">
   <meta name="theme-color" content="#000000">
   <link rel="icon" href="/favicon.ico" sizes="any">
 
@@ -24,26 +24,27 @@
 
   <main id="top">
 
-    <section class="hero-split">
-      <div class="wrap hero-split__grid">
-        <div>
-          <div class="eyebrow">Product / Digital Menu System</div>
-          <h1>Menus That Move as Fast as Your Business</h1>
-          <p>Instantly deploy fresh dynamic menus, prices, and layouts across multiple counter boards and dining displays. No cloud platform delays — just complete local network reliability on demand.</p>
+    <section class="hero-cinematic" aria-label="Digital Menu Systems">
+      <div class="hero-video-wrap" aria-hidden="true">
+        <video id="heroVideo" class="hero-video" autoplay muted loop playsinline preload="metadata" poster="/assets/videos/digital-menu.jpg" tabindex="-1">
+          <source src="/assets/videos/digital-menu.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="wrap hero-cinematic__content">
+        <div class="hero-fallback-title">
+          <div class="eyebrow">Digital Menu Systems</div>
+          <h1>Smarter Menus. Better Business.</h1>
+        </div>
+        <div class="hero-cinematic__bottom">
+          <p class="hero-description">Bring your menus to life. Update prices, offers and layouts across your screens from one dashboard, with less printing and more flexibility.</p>
           <div class="btns">
             <a class="btn primary" href="/quote/?service=menus">Request a Demo</a>
             <a class="btn" href="#command">See How It Works</a>
           </div>
         </div>
-        <div class="menu-board">
-          <div class="menu-board__in">
-            <div class="menu-board__title">DAILY SPECIALS <span>KNOVALAB DISPLAY</span></div>
-            <div class="dish"><div><b>Smoked Brisket Burger</b><small>House-smoked brisket, cheddar &amp; onion jam</small></div><div class="price">$14.00</div></div>
-            <div class="dish"><div><b>Crispy Hot Chicken Sandwich</b><small>Buttermilk fried chicken with spicy slaw</small></div><div class="price">$14.00</div></div>
-            <div class="dish"><div><b>Truffle Mac-Cut Fries</b><small>Parmesan, truffle oil &amp; fresh herbs</small></div><div class="price">$6.00</div></div>
-          </div>
-        </div>
       </div>
+      <button class="hero-video-toggle" id="heroVideoToggle" type="button" aria-label="Pause background video" hidden>Pause</button>
     </section>
 
     <section class="section">
@@ -203,6 +204,7 @@
 
   <script src="/js/main.js" defer></script>
   <script src="/js/include.js" defer></script>
+  <script src="/js/pages/menus.js" defer></script>
   <script src="/knovalab-enhance.js"></script>
 </body>
 </html>
