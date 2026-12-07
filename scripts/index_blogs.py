@@ -1,6 +1,7 @@
 from pathlib import Path
 from html.parser import HTMLParser
 import json, math, re
+from urllib.parse import quote
 class Article(HTMLParser):
  def __init__(self): super().__init__(); self.meta={}; self.title=''; self.in_title=False; self.depth=0; self.words=[]
  def handle_starttag(self,tag,attrs):
@@ -20,6 +21,6 @@ for f in sorted((root/'blog').glob('*/index.html')):
  a=Article();a.feed(f.read_text(encoding='utf-8'));m=a.meta
  if not m.get('blog-date') or not m.get('blog-category'):continue
  url='/blog/'+f.parent.name+'/'
- items.append(dict(title=a.title.split(' | ')[0],description=m.get('description',''),category=m['blog-category'],date=m['blog-date'],url=url,image=url+'hero-image.jpeg',minutes=max(1,math.ceil(len(a.words)/200))))
+ items.append(dict(title=a.title.split(' | ')[0],description=m.get('description',''),category=m['blog-category'],date=m['blog-date'],url=url,image=url+quote(m.get('blog-image','hero-image.jpeg')),minutes=max(1,math.ceil(len(a.words)/200))))
 items.sort(key=lambda a:a['date'],reverse=True)
 (root/'blog/blogs.json').write_text(json.dumps(items,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
