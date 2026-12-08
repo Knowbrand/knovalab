@@ -1,5 +1,13 @@
-
 [
+  {
+    "title": "Does your business really need a website in 2027?",
+    "description": "A practical guide to visibility, credibility and turning online interest into enquiries.",
+    "category": "Web Services",
+    "date": "2026-12-08",
+    "url": "/blog/blog1/",
+    "image": "/blog/blog1/hero-image.jpeg",
+    "minutes": 2
+  },
   {
     "title": "The Hidden Cost of Printed Menus: Is It Time to Go Digital?",
     "description": "Compare printing, screen costs, updates and everyday restaurant operations.",
